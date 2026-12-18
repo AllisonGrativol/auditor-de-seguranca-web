@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Auditor de Segurança Web — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1128"/>
+      <stop offset="0.6" stop-color="#14295e"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <!-- escudo com checklist de cabeçalhos -->
+  <g fill="none" stroke="#93c5fd" stroke-width="5" stroke-linejoin="round">
+    <path d="M985 45 L1085 82 V165 C1085 225 1040 262 985 282 C930 262 885 225 885 165 V82 Z"/>
+  </g>
+  <g stroke="#4ade80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M935 128 L962 155 L1015 100"/>
+  </g>
+  <g stroke="#fbbf24" stroke-width="6" stroke-linecap="round">
+    <line x1="945" y1="195" x2="1025" y2="195"/>
+    <line x1="955" y1="225" x2="1015" y2="225"/>
+  </g>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="16" fill="#bfdbfe" text-anchor="middle">
+    <text x="985" y="308">HSTS · CSP · cookies</text>
+  </g>
+  <text x="70" y="112" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Auditor de Segurança Web</text>
+  <text x="72" y="162" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="25" fill="#dbeafe">Cabeçalhos HTTP, CORS e cookies — só em sites autorizados</text>
+  <text x="72" y="202" font-family="Consolas, Menlo, monospace" font-size="20" fill="#93c5fd">python3 src/main.py https://exemplo.com.br/ --simular</text>
+  <g>
+    <rect x="72" y="230" width="215" height="40" rx="20" fill="#16a34a"/>
+    <circle cx="98" cy="250" r="7" fill="#ffffff"/>
+    <text x="114" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#ffffff">MVP FUNCIONAL</text>
+  </g>
+  <text x="308" y="257" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="19" fill="#bfdbfe">18 testes passando · Python · sem dependências</text>
+<g aria-label="logotipo"><rect x="1088" y="18" width="94" height="94" rx="24" fill="#15803d" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/><text x="1135" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">🛡</text></g>
+</svg>
